@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- tailwind CND -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Daisy UI CND -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-slate-800 outfit">
+    <section
+      class="bg-gray-200 max-w-md min-h-screen py-6 mx-auto flex flex-col gap-10 justify-center items-center"
+    >
+      <img src="./assets/Logo-full.png" width="200" style="padding: 10px" />
+
+      <!-- login Form -->
+
+      <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+        <div class="card-body">
+          <form class="fieldset">
+            <label class="label text-black text-base">Mobile Number</label>
+            <input
+              id="account-number"
+              type="text"
+              class="input border-none rounded-2xl bg-gray-200 text-base"
+              placeholder="Enter your number"
+              required
+            />
+            <label class="label text-black text-base">4 Digit Pin</label>
+            <input
+              type="password"
+              id="pin"
+              class="input border-none rounded-2xl bg-gray-200 text-base"
+              placeholder="Enter 4 Digit Pin"
+              required
+            />
+            <button
+              id="login-btn"
+              class="btn btn-neutral bg-[#3B25C1] mt-4 border-none rounded-2xl text-base"
+            >
+              Login
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- javascript file -->
+    <script src="login.js"></script>
+  </body>
+</html>
